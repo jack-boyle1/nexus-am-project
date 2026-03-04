@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+  }
+  
+  #ui-panel {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    width: 280px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  
+  button, select, input {
+    margin-top: 5px;
+    width: 100%;
+  }
+  
+  canvas {
+    display: block;
+  }
